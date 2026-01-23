@@ -17,7 +17,11 @@ a {
     color: rgb(79 128 199);
 }
 
-h1, h2, h3, h4, h5 {
+h1,
+h2,
+h3,
+h4,
+h5 {
     font-weight: 300;
 }
 
@@ -27,9 +31,23 @@ h1, h2, h3, h4, h5 {
 }
 
 #projects .projects-list {
-    column-count: 3;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+    /* adjust spacing as needed */
     width: 100%;
-    overflow: hidden;
+}
+
+@media (max-width: 900px) {
+    #projects .projects-list {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    #projects .projects-list {
+        grid-template-columns: 1fr;
+    }
 }
 
 #projects .projects-list .card {
@@ -38,4 +56,20 @@ h1, h2, h3, h4, h5 {
     margin: 0;
     margin-bottom: 1rem;
     box-sizing: border-box;
+}
+
+#projects .card-date {
+    font-size: 0.8rem;
+}
+
+/* Bootstrap Extensions */
+
+@media (min-width: 768px) {
+    .w-md-100 {
+        width: 100% !important;
+    }
+
+    .w-md-80 {
+        width: 80% !important;
+    }
 }
