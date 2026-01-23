@@ -1,0 +1,41 @@
+/* Custom styles to complement Bootstrap */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Roboto, 'Times New Roman', serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #ffffff;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(79 128 199);
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 300;
+}
+
+#projects .badge {
+    border: 1px solid black;
+    color: black;
+}
+
+#projects .projects-list {
+    column-count: 3;
+    width: 100%;
+    overflow: hidden;
+}
+
+#projects .projects-list .card {
+    display: inline-block;
+    width: 100%;
+    margin: 0;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+}
