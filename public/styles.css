@@ -62,6 +62,10 @@ h5 {
     font-size: 0.8rem;
 }
 
+.profile-photo-desktop {
+    max-width: 75px;
+}
+
 /* Bootstrap Extensions */
 
 @media (min-width: 768px) {
