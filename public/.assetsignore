@@ -1,0 +1,32 @@
+# Worker / tooling (not part of static site)
+**/.DS_Store
+
+# Bootstrap: site uses bootstrap.min.css only
+assets/bootstrap-5.3.8/js/
+assets/bootstrap-5.3.8/css/bootstrap-grid*
+assets/bootstrap-5.3.8/css/bootstrap-reboot*
+assets/bootstrap-5.3.8/css/bootstrap-utilities*
+assets/bootstrap-5.3.8/css/bootstrap.css
+assets/bootstrap-5.3.8/css/bootstrap.min.css.map
+assets/bootstrap-5.3.8/css/bootstrap.rtl*
+
+# Font Awesome: site uses css/all.min.css + webfonts only
+assets/font-awesome-7/metadata/
+assets/font-awesome-7/scss/
+assets/font-awesome-7/sprites/
+assets/font-awesome-7/sprites-full/
+assets/font-awesome-7/svgs/
+assets/font-awesome-7/svgs-full/
+assets/font-awesome-7/css/all.css
+assets/font-awesome-7/css/fontawesome*
+assets/font-awesome-7/css/v4*
+assets/font-awesome-7/css/brands*
+assets/font-awesome-7/css/regular*
+assets/font-awesome-7/css/solid*
+assets/font-awesome-7/css/svg*
+assets/font-awesome-7/css/v5*
+assets/font-awesome-7/js/
+assets/bootstrap-5.3.8/css/bootstrap.css.map
+
+# GitHub Pages legacy
+CNAME.github-pages-legacy

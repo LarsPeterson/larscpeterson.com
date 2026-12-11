@@ -1,0 +1,69 @@
+import {
+	SELF,
+	createExecutionContext,
+	env,
+	waitOnExecutionContext,
+} from "cloudflare:test";
+import { describe, expect, it } from "vitest";
+import worker from "../src/index";
+
+async function fetchViaWorker(url: string): Promise<Response> {
+	const request = new Request(url);
+	const ctx = createExecutionContext();
+	// Vitest pool Request typings omit full IncomingRequestCfProperties.
+	const response = await worker.fetch(
+		request as Parameters<NonNullable<typeof worker.fetch>>[0],
+		env as Env,
+	);
+	await waitOnExecutionContext(ctx);
+	return response;
+}
+
+describe("Worker integration", () => {
+	it("serves index.html on preview host without redirect", async () => {
+		const response = await SELF.fetch(
+			"https://larscpeterson.lars-788.workers.dev/",
+		);
+		expect(response.status).toBe(200);
+		expect(response.url).toBe("https://larscpeterson.lars-788.workers.dev/");
+		const html = await response.text();
+		expect(html).toContain("Lars Peterson");
+		expect(html).toContain('src="posthog.js"');
+	});
+
+	it("serves static assets", async () => {
+		const response = await SELF.fetch(
+			"https://larscpeterson.lars-788.workers.dev/styles.css",
+		);
+		expect(response.status).toBe(200);
+		expect(response.headers.get("content-type")).toMatch(/text\/css/);
+	});
+
+	it("returns 301 for www production host", async () => {
+		const response = await fetchViaWorker(
+			"https://www.larscpeterson.com/path?q=1",
+		);
+		expect(response.status).toBe(301);
+		expect(response.headers.get("location")).toBe(
+			"https://larscpeterson.com/path?q=1",
+		);
+	});
+
+	it("returns 301 for http production host", async () => {
+		const response = await fetchViaWorker("http://larscpeterson.com/foo");
+		expect(response.status).toBe(301);
+		expect(response.headers.get("location")).toBe(
+			"https://larscpeterson.com/foo",
+		);
+	});
+
+	it("applies security headers to HTML responses", async () => {
+		const response = await SELF.fetch(
+			"https://larscpeterson.lars-788.workers.dev/",
+		);
+		expect(response.headers.get("Content-Security-Policy")).toContain(
+			"default-src 'self'",
+		);
+		expect(response.headers.get("X-Frame-Options")).toBe("DENY");
+	});
+});
