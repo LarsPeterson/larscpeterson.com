@@ -39,6 +39,20 @@ describe("Worker integration", () => {
 		expect(response.headers.get("content-type")).toMatch(/text\/css/);
 	});
 
+	it("serves favicon assets without 404", async () => {
+		const svg = await SELF.fetch(
+			"https://larscpeterson.lars-788.workers.dev/favicon.svg",
+		);
+		expect(svg.status).toBe(200);
+		expect(svg.headers.get("content-type")).toMatch(/image\/svg\+xml/);
+
+		const ico = await SELF.fetch(
+			"https://larscpeterson.lars-788.workers.dev/favicon.ico",
+		);
+		expect(ico.status).toBe(200);
+		expect(ico.headers.get("content-type")).toMatch(/image\/vnd\.microsoft\.icon|image\/x-icon/);
+	});
+
 	it("returns 301 for www production host", async () => {
 		const response = await fetchViaWorker(
 			"https://www.larscpeterson.com/path?q=1",

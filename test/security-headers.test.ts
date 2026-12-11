@@ -21,6 +21,9 @@ describe("applySecurityHeaders", () => {
 		expect(response.headers.get("Permissions-Policy")).toContain(
 			"geolocation=()",
 		);
+		expect(response.headers.get("Permissions-Policy")).not.toContain(
+			"web-share",
+		);
 	});
 
 	it("CSP allows PostHog and Google Fonts without unsafe-inline scripts", () => {
