@@ -4,153 +4,206 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lars Peterson</title>
+    <title>Lars Peterson — Software Engineering &amp; Agentic AI</title>
+    <meta name="description" content="Lars Peterson — Software Engineer focused on cloud-native development and Agentic AI. Experience at Keeper Security, Kratos Defense, and more.">
+    <link rel="canonical" href="https://larscpeterson.com/">
+    <meta property="og:title" content="Lars Peterson">
+    <meta property="og:description" content="Software Engineering &amp; Agentic AI">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://larscpeterson.com/">
+    <meta property="og:image" content="https://larscpeterson.com/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://larscpeterson.com/og-image.png">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="stylesheet" href="assets/bootstrap-5.3.8/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/font-awesome-7/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <script src="posthog.js" defer></script>
 </head>
 
 <body>
-    <main class="container my-2 my-md-5">
-        <section id="about" class="mb-3">
-            <div class="row">
-                <div class="col-12 d-md-none">
-                    <img src="assets/images/lars-peterson.jpeg" alt="Profile Picture" class="img-fluid rounded-circle mb-3 w-25 w-md-80 profile-photo-mobile">
+    <header class="site-header">
+        <a class="brand" href="#about">
+            <svg class="brand-mark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-hidden="true">
+                <rect width="32" height="32" rx="7" fill="#0f172a" stroke="#2563eb" stroke-width="1"/>
+                <path fill="#2563eb" d="M8 9h2.5v10.5H17V21H8z"/>
+                <path fill="#fff" d="M17.5 9H20c2.8 0 5 2.2 5 5s-2.2 5-5 5h-1.5V21H17.5V9zm2.5 8.5H20c1.4 0 2.5-1.1 2.5-2.5S21.4 12.5 20 12.5h-1.5v5z"/>
+            </svg>
+            <span class="brand-name">Lars Peterson</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section id="about" class="section hero">
+            <div class="hero-grid">
+                <div class="hero-photo-wrap">
+                    <img src="assets/images/lars-peterson.jpeg" alt="Portrait of Lars Peterson" class="hero-photo" width="280" height="280">
                 </div>
-                <div class="col-12 col-md-12 align-content-center">
-                    <img src="assets/images/lars-peterson.jpeg" alt="Profile Picture" class="img-fluid rounded-circle mb-3 d-none d-md-inline-block profile-photo-desktop">
-                    <h1 class="d-inline-block mb-3 ms-0 ms-md-3">Hello! I'm <b>Lars Peterson</b>.</h1>
-                </div>
-                <div class="col-12">
-                    <p class="text-start">
+                <div class="hero-copy">
+                    <p class="hero-eyebrow">Software Engineering &amp; Agentic AI</p>
+                    <h1 class="hero-title">Hello! I'm <strong>Lars Peterson</strong>.</h1>
+                    <p class="hero-lead">
                         I am a Software Engineer with expertise in C# .NET, JavaScript, and Python. My experience focuses on
                         cloud native web development, APIs, cybersecurity, containerization, databases and microservices, but since 2025 I am focused on Agentic AI exclusively. I have 8 years of
-                        experience and have worked for companies like <a href="https://www.keepersecurity.com/">Keeper Security</a> and <a href="https://www.kratosdefense.com/">Kratos Defense & Security</a>.
+                        experience and have worked for companies like <a href="https://www.keepersecurity.com/">Keeper Security</a> and <a href="https://www.kratosdefense.com/">Kratos Defense &amp; Security</a>.
                     </p>
-                </div>
-                <div class="col-12">
-                    <div class="mb-3">
-                        <a href="https://github.com/LarsPeterson" class="text-dark">
-                            <i class="fa-brands fa-github h4"></i>
+                    <div class="social-row">
+                        <a href="https://github.com/LarsPeterson" class="social-pill" rel="me noopener noreferrer" target="_blank">
+                            <i class="fa-brands fa-github" aria-hidden="true"></i>
+                            <span>GitHub</span>
                         </a>
-                        <a href="https://www.linkedin.com/in/larscpeterson/" class="text-dark">
-                            <i class="fa-brands fa-linkedin h4"></i>
+                        <a href="https://www.linkedin.com/in/larscpeterson/" class="social-pill" rel="me noopener noreferrer" target="_blank">
+                            <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                            <span>LinkedIn</span>
                         </a>
-                        <a href="https://x.com/LarsCPeterson" class="text-dark">
-                            <i class="fa-brands fa-x-twitter h4"></i>
+                        <a href="https://x.com/LarsCPeterson" class="social-pill" rel="me noopener noreferrer" target="_blank">
+                            <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                            <span>X</span>
                         </a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="education" class="mb-3">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="mb-3 h4">Education</h2>
-                    <ul class="list-unstyled">
-                        <!-- <li class="mb-2"><strong>B.A. in Computer Science</strong>, Western Governors University, 2027</li> -->
-                        <!-- <li class="mb-2"><strong>Agentic AI</strong>, Certificate from Johns Hopkins University, 2025</li> -->
-                        <li class="mb-2">AI Agents and Agentic AI with Python & Generative AI, <a href="https://www.coursera.org/account/accomplishments/verify/GPBNJG4JBVLR">Certificate from Vanderbilt University</a>, 2025</li>
-                    </ul>
-                </div>
+        <section id="experience" class="section">
+            <div class="section-head">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-kicker">Eight years building cloud-native systems</p>
+            </div>
+            <ol class="timeline">
+                <li class="timeline-item">
+                    <span class="timeline-date">2022–2025</span>
+                    <div class="timeline-card">
+                        <h3 class="timeline-role">Lead Software Engineer</h3>
+                        <p class="timeline-org"><a href="https://hfssoft.com">Health Financial Systems</a></p>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <span class="timeline-date">2021–2022</span>
+                    <div class="timeline-card">
+                        <h3 class="timeline-role">Lead Software Engineer</h3>
+                        <p class="timeline-org"><a href="https://opeeka.com">Opeeka AI</a></p>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <span class="timeline-date">2020–2021</span>
+                    <div class="timeline-card">
+                        <h3 class="timeline-role">Software Engineer</h3>
+                        <p class="timeline-org"><a href="https://kratosdefense.com">Kratos Defense and Security Solutions</a></p>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <span class="timeline-date">2020</span>
+                    <div class="timeline-card">
+                        <h3 class="timeline-role">Software Engineer</h3>
+                        <p class="timeline-org"><a href="https://dontdrivedirty.com">Quick Quack Car Wash</a></p>
+                    </div>
+                </li>
+                <li class="timeline-item">
+                    <span class="timeline-date">2017–2020</span>
+                    <div class="timeline-card">
+                        <h3 class="timeline-role">Software Engineer</h3>
+                        <p class="timeline-org"><a href="https://keepersecurity.com">Keeper Security</a></p>
+                    </div>
+                </li>
+            </ol>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-head">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-kicker">Selected work and hackathons</p>
+            </div>
+            <div class="project-grid">
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="assets/images/projects/chrome-extension.png" alt="Geolocation Spoofing Chrome extension">
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Geolocation Spoofing</h3>
+                        <div class="project-tags">
+                            <span class="tag">2025</span>
+                            <span class="tag">Chrome Extension</span>
+                        </div>
+                        <p class="project-text">Prevents the geolocation browser API from being used to track your location. Needs to be used in conjunction with a VPN.</p>
+                        <a href="#" class="project-link">Github</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="assets/images/projects/ypt-stop-human-trafficking.jpeg" alt="Stop Human Trafficking hackathon">
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Stop Human Trafficking</h3>
+                        <div class="project-tags">
+                            <span class="tag">2020</span>
+                            <span class="tag">Hackathon</span>
+                        </div>
+                        <p class="project-text">Participated in a hackathon to propose a new tool to help fight human trafficking. This event was organized by Young Professionals in Transportation.</p>
+                        <a href="https://www.eventbrite.com/e/ypt-stop-human-trafficking-hackathon-tickets-85426056635" class="project-link" rel="noopener noreferrer" target="_blank">Read More</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="assets/images/projects/sac-hacks.jpg" alt="SacHacks hackathon">
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">SacHacks</h3>
+                        <div class="project-tags">
+                            <span class="tag">2020</span>
+                            <span class="tag">Hackathon</span>
+                        </div>
+                        <p class="project-text">Participated in a 3-day hackathon to build any idea we wanted. We built a VR interactive experience to teach people CPR.</p>
+                        <a href="https://devpost.com/software/how-about-robot#updates" class="project-link" rel="noopener noreferrer" target="_blank">Read More</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-media">
+                        <img src="assets/images/projects/ludum-dare.png" alt="Ludum Dare 37 game jam">
+                    </div>
+                    <div class="project-body">
+                        <h3 class="project-title">Ludum Dare 37</h3>
+                        <div class="project-tags">
+                            <span class="tag">2016</span>
+                            <span class="tag">Hackathon</span>
+                        </div>
+                        <p class="project-text">Participated in a 3-day hackathon to build a game under the theme of "One Room". We submitted a Unity3D WebGL game built from scratch.</p>
+                    </div>
+                </article>
             </div>
         </section>
 
-        <section id="experience" class="mb-3">
-            <div class="row">
-                <div class="col-12">
-                    <h2 class="mb-3 h4">Experience</h2>
-                    <ul class="list-unstyled">
-                        <li class="mb-2">Lead Software Engineer, <a href="https://hfssoft.com">Health Financial Systems</a>, 2022-2025</li>
-                        <li class="mb-2">Lead Software Engineer, <a href="https://opeeka.com">Opeeka AI</a>, 2021-2022</li>
-                        <li class="mb-2">Software Engineer, <a href="https://kratosdefense.com">Kratos Defense and Security Solutions</a>, 2020-2021</li>
-                        <li class="mb-2">Software Engineer, <a href="https://dontdrivedirty.com">Quick Quack Car Wash</a>, 2020</li>
-                        <li class="mb-2">Software Engineer, <a href="https://keepersecurity.com">Keeper Security</a>, 2017-2020</li>
-                    </ul>
-                </div>
+        <section id="education" class="section">
+            <div class="section-head">
+                <h2 class="section-title">Education</h2>
             </div>
-        </section>
-
-        <section id="projects" class="mb-3">
-            <h2 class="mb-3 h4">Projects</h2>
-
-            <div class="projects-list">
-                <!--                <div class="card" style="display: inline-block; width: 100%; margin: 0; margin-bottom: 1rem; flex: 1 1 calc(25% - 1rem); box-sizing: border-box;">-->
-                <!--                    <div class="card-body">-->
-                <!--                        <img class="card-img-top mb-4" src="https://placehold.co/600x400" alt="Card image cap">-->
-                <!--                        <h5 class="card-title">binaural.fm</h5>-->
-                <!--                        <div class="mb-2"><span class="badge rounded-pill">SaaS</span></div>-->
-                <!--                        <p class="card-text">AI platform for generating high quality binaural beats with background music. AI platform for generating high quality binaural beats with background music.  AI platform for generating high quality binaural beats with background music. AI platform for generating high quality binaural beats with background music.</p>-->
-                <!--                        <a href="#" class="card-link">Website</a>-->
-                <!--                    </div>-->
-                <!--                </div>-->
-
-                <div class="card">
-                    <div class="card-body">
-                        <img class="card-img-top mb-4" src="assets/images/projects/chrome-extension.png" alt="Card image cap">
-                        <h5 class="card-title">Geolocation Spoofing</h5>
-                        <div class="card-category mb-2">
-                            <span class="badge rounded-pill">2025</span>
-                            <span class="badge rounded-pill">Chrome Extension</span>
-                        </div>
-                        <p class="card-text">Prevents the geolocation browser API from being used to track your location. Needs to be used in conjunction with a VPN.</p>
-                        <a href="#" class="card-link">Github</a>
+            <ul class="education-list">
+                <li class="education-item">
+                    <span class="education-year">2025</span>
+                    <div class="education-card">
+                        <p class="education-detail">AI Agents and Agentic AI with Python &amp; Generative AI, <a href="https://www.coursera.org/account/accomplishments/verify/GPBNJG4JBVLR">Certificate from Vanderbilt University</a></p>
                     </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-body">
-                        <img class="card-img-top mb-4" src="assets/images/projects/ypt-stop-human-trafficking.jpeg" alt="Card image cap">
-                        <h5 class="card-title">Stop Human Trafficking</h5>
-                        <div class="mb-2">
-                            <span class="badge rounded-pill">2020</span>
-                            <span class="badge rounded-pill">Hackathon</span>
-                        </div>
-                        <p class="card-text">Participated in a hackathon to propose a new tool to help fight human trafficking. This event was organized by Young Professionals in Transportation.</p>
-                        <a href="https://www.eventbrite.com/e/ypt-stop-human-trafficking-hackathon-tickets-85426056635" class="card-link">Read More</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-body">
-                        <img class="card-img-top mb-4" src="assets/images/projects/sac-hacks.jpg" alt="Card image cap">
-                        <h5 class="card-title">SacHacks</h5>
-                        <div class="mb-2">
-                            <span class="badge rounded-pill">2020</span>
-                            <span class="badge rounded-pill">Hackathon</span>
-                        </div>
-                        <p class="card-text">Participated in a 3-day hackathon to build any idea we wanted. We built a VR interactive experience to teach people CPR.</p>
-                        <a href="https://devpost.com/software/how-about-robot#updates" class="card-link">Read More</a>
-                    </div>
-                </div>
-
-                <div class="card">
-                    <div class="card-body">
-                        <img class="card-img-top mb-4" src="assets/images/projects/ludum-dare.png" alt="Card image cap">
-                        <h5 class="card-title">Ludum Dare 37</h5>
-                        <div class="mb-2">
-                            <span class="badge rounded-pill">2016</span>
-                            <span class="badge rounded-pill">Hackathon</span>
-                        </div>
-                        <p class="card-text">Participated in a 3-day hackathon to build a game under the theme of "One Room". We submitted a Unity3D WebGL game built from scratch.</p>
-                    </div>
-                </div>
-            </div>
+                </li>
+            </ul>
         </section>
     </main>
 
-    <footer class="py-4 mt-5">
-        <div class="container text-center">
-            <p class="mb-0">&copy; 2025 Lars Peterson</p>
-        </div>
+    <footer class="site-footer">
+        <p>&copy; 2026 Lars Peterson</p>
     </footer>
 </body>
 
