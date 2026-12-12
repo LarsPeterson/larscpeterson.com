@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OG Image</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      width: 1200px;
+      height: 630px;
+      overflow: hidden;
+    }
+
+  .og {
+      width: 1200px;
+      height: 630px;
+      display: flex;
+      align-items: center;
+      gap: 72px;
+      padding: 0 88px;
+      font-family: "DejaVu Sans", system-ui, sans-serif;
+      background-color: #0f172a;
+      background-image:
+        linear-gradient(145deg, #0f172a 0%, #1e293b 55%, #172554 100%),
+        linear-gradient(rgba(37, 99, 235, 0.07) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(37, 99, 235, 0.07) 1px, transparent 1px);
+      background-size: 100% 100%, 56px 56px, 56px 56px;
+    }
+
+    .monogram-wrap {
+      flex-shrink: 0;
+      width: 200px;
+      height: 200px;
+    }
+
+    .monogram-wrap svg {
+      display: block;
+      width: 200px;
+      height: 200px;
+    }
+
+    .copy {
+      flex: 1;
+      min-width: 0;
+      padding-top: 8px;
+    }
+
+    .title {
+      font-size: 68px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      color: #f8fafc;
+      margin-bottom: 20px;
+    }
+
+    .subtitle {
+      font-size: 34px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.35;
+      color: #94a3b8;
+      margin-bottom: 48px;
+      max-width: 14ch;
+    }
+
+    .domain {
+      font-family: "DejaVu Sans Mono", ui-monospace, monospace;
+      font-size: 26px;
+      font-weight: 500;
+      color: #60a5fa;
+      letter-spacing: 0.02em;
+    }
+  </style>
+</head>
+<body>
+  <div class="og">
+    <div class="monogram-wrap" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+        <rect width="32" height="32" rx="7" fill="#0f172a" stroke="#2563eb" stroke-width="1"/>
+        <path fill="#2563eb" d="M8 9h2.5v10.5H17V21H8z"/>
+        <path fill="#fff" d="M17.5 9H20c2.8 0 5 2.2 5 5s-2.2 5-5 5h-1.5V21H17.5V9zm2.5 8.5H20c1.4 0 2.5-1.1 2.5-2.5S21.4 12.5 20 12.5h-1.5v5z"/>
+      </svg>
+    </div>
+    <div class="copy">
+      <p class="title">Lars Peterson</p>
+      <p class="subtitle">Software Engineering &amp; Agentic AI</p>
+      <p class="domain">larscpeterson.com</p>
+    </div>
+  </div>
+</body>
+</html>
