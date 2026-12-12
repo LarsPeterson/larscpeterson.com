@@ -45,12 +45,38 @@ describe("Worker integration", () => {
 		);
 		expect(svg.status).toBe(200);
 		expect(svg.headers.get("content-type")).toMatch(/image\/svg\+xml/);
+		const svgBody = await svg.text();
+		expect(svgBody).toContain('viewBox="0 0 32 32"');
 
 		const ico = await SELF.fetch(
 			"https://larscpeterson.lars-788.workers.dev/favicon.ico",
 		);
 		expect(ico.status).toBe(200);
 		expect(ico.headers.get("content-type")).toMatch(/image\/vnd\.microsoft\.icon|image\/x-icon/);
+	});
+
+	it("serves Open Graph image without 404", async () => {
+		const response = await SELF.fetch(
+			"https://larscpeterson.lars-788.workers.dev/og-image.png",
+		);
+		expect(response.status).toBe(200);
+		expect(response.headers.get("content-type")).toMatch(/image\/png/);
+		const bytes = await response.arrayBuffer();
+		expect(bytes.byteLength).toBeGreaterThan(1000);
+	});
+
+	it("includes social and Open Graph metadata in index.html", async () => {
+		const response = await SELF.fetch(
+			"https://larscpeterson.lars-788.workers.dev/",
+		);
+		const html = await response.text();
+		expect(html).toContain('rel="canonical" href="https://larscpeterson.com/"');
+		expect(html).toContain('property="og:image" content="https://larscpeterson.com/og-image.png"');
+		expect(html).toContain('property="og:image:width" content="1200"');
+		expect(html).toContain('property="og:image:height" content="630"');
+		expect(html).toContain('name="twitter:card" content="summary_large_image"');
+		expect(html).not.toMatch(/\bstyle\s*=/);
+		expect(html).not.toMatch(/<script(?![^>]*\ssrc=)/);
 	});
 
 	it("returns 301 for www production host", async () => {
